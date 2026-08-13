@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>A Cidade Perdida</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <section class="game">
+
+            <div class="badge">🏺 AVENTURA</div>
+
+            <h1>🌿 A Cidade Perdida</h1>
+
+            <p class="intro">
+                Uma antiga cidade foi descoberta no coração da floresta.
+                Você é o explorador responsável por descobrir seus segredos.
+            </p>
+
+            <div class="story-box">
+
+                <div id="imagem">🌳</div>
+
+                <h2 id="titulo">O início da aventura</h2>
+
+                <p id="historia">
+                    Depois de uma longa caminhada pela floresta,
+                    você encontra uma antiga placa de pedra.
+                    Ela indica dois caminhos: um leva até um templo
+                    e o outro desaparece entre as árvores.
+                </p>
+
+                <div id="opcoes" class="options">
+
+                    <button onclick="escolher(1)">
+                        🏛️ Explorar o templo
+                    </button>
+
+                    <button onclick="escolher(2)">
+                        🌲 Seguir pela floresta
+                    </button>
+
+                </div>
+
+            </div>
+
+            <button id="reiniciar" onclick="reiniciar()" class="restart">
+                🔄 Reiniciar aventura
+            </button>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
